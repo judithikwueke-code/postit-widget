@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Post-it</string>
+    <string name="note_placeholder">Tap to write a note...</string>
+    <string name="save">Save</string>
+    <string name="widget_description">Shows whichever tab is active in the app: notes, goals, habits, shopping, or reminders</string>
+</resources>
